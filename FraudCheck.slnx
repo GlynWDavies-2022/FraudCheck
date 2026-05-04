@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="FraudCheck.API/FraudCheck.API.csproj" />
   <Project Path="FraudCheck.Application/FraudCheck.Application.csproj" />
+  <Project Path="FraudCheck.Domain.Tests/FraudCheck.Domain.Tests.csproj" />
   <Project Path="FraudCheck.Domain/FraudCheck.Domain.csproj" />
   <Project Path="FraudCheck.Infrastructure/FraudCheck.Infrastructure.csproj" />
 </Solution>

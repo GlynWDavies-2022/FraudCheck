@@ -9,5 +9,6 @@ public class Payment : BaseEntity
     public required decimal Amount { get; set; }
     public required string Reference {  get; set; }
     public required bool IsProcessed { get; set; }
-    public required PaymentFile PaymentFileId { get; set; }
+    public required PaymentFile PaymentFile { get; set; }
+    public required int PaymentFileId { get; set; }
 }
